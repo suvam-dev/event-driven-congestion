@@ -1,0 +1,3 @@
+# Legacy static HTML snapshots (kept for reference / convert.py)
+legacy/** linguist-vendored=true
+frontend/legacy/** linguist-vendored=true
